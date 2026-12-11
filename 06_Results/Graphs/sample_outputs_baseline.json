@@ -1,0 +1,30 @@
+[
+ {
+  "kind": "ACCEPTED - correct",
+  "split": "pd_known",
+  "path": "04_Dataset/raw/plantdoc/test/Corn leaf blight/160314_web.jpg",
+  "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+  "conf": 0.9869736433029175
+ },
+ {
+  "kind": "ABSTAINED - unfamiliar crop",
+  "split": "pd_novel",
+  "path": "04_Dataset/raw/plantdoc/train/grape leaf/Wild_Grape_Leaf.jpg",
+  "predicted": "Tomato___Late_blight",
+  "conf": 0.7745169401168823
+ },
+ {
+  "kind": "ABSTAINED - not a leaf",
+  "split": "dtd",
+  "path": "04_Dataset/raw/dtd/polka-dotted_0097.jpg",
+  "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+  "conf": 0.5548219084739685
+ },
+ {
+  "kind": "FAILURE - confident but wrong",
+  "split": "pd_known",
+  "path": "04_Dataset/raw/plantdoc/test/Potato leaf late blight/20090710-lateblight.jpg",
+  "predicted": "Tomato___Late_blight",
+  "conf": 0.9979444146156311
+ }
+]

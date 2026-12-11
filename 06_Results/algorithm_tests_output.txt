@@ -1,0 +1,13 @@
+PASS AUROC equals sklearn (with ties) 0.760324
+PASS Golden-section T equals scipy optimum T=1.5765 scipy=1.5764
+PASS Temperature scaling lowers NLL 
+PASS Mahalanobis equals textbook formula max err 1.30e-13
+PASS ECE ~ 0 when calibrated 
+PASS ECE large when over-confident 
+PASS Risk-coverage: oracle score beats random 0.046 < 0.287
+PASS Risk at full coverage = error rate 
+PASS threshold_for_tpr keeps 95 % 
+PASS softmax rows sum to 1 
+PASS energy_score = T * logsumexp(z/T) 
+
+11/11 tests passed

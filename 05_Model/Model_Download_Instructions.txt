@@ -1,0 +1,19 @@
+MODEL INSTRUCTIONS
+==================
+
+Pre-trained starting point (downloaded automatically by the `timm` library on first use):
+    EfficientNet-B0, ImageNet-1k weights "efficientnet_b0.ra_in1k"
+    https://huggingface.co/timm/efficientnet_b0.ra_in1k
+    M. Tan and Q. Le, "EfficientNet: Rethinking model scaling for CNNs," ICML 2019.
+
+Fine-tuned models produced by this project (about 16 MB each) are already in this folder:
+    baseline.pt            light data augmentation
+    strong.pt              field-like strong augmentation  (the "proposed" model, used by the demo)
+    abstention_baseline.npz / abstention_strong.npz
+                           everything the abstention rule needs: temperature T, Mahalanobis
+                           parameters, fusion statistics and thresholds
+
+To re-create them from scratch (about 10-20 minutes on an Apple M3 Pro):
+    cd 03_Source_Code
+    python main.py train
+    python main.py eval

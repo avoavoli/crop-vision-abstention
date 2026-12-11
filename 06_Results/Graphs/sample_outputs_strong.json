@@ -1,0 +1,30 @@
+[
+ {
+  "kind": "ACCEPTED - correct",
+  "split": "pd_known",
+  "path": "04_Dataset/raw/plantdoc/test/Corn Gray leaf spot/strom5.jpg",
+  "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+  "conf": 0.9028506278991699
+ },
+ {
+  "kind": "ABSTAINED - unfamiliar crop",
+  "split": "pd_novel",
+  "path": "04_Dataset/raw/plantdoc/train/grape leaf/Wild_Grape_Leaf.jpg",
+  "predicted": "Tomato___Early_blight",
+  "conf": 0.9151255488395691
+ },
+ {
+  "kind": "ABSTAINED - not a leaf",
+  "split": "dtd",
+  "path": "04_Dataset/raw/dtd/polka-dotted_0097.jpg",
+  "predicted": "Potato___Late_blight",
+  "conf": 0.19377361238002777
+ },
+ {
+  "kind": "FAILURE - confident but wrong",
+  "split": "pd_known",
+  "path": "04_Dataset/raw/plantdoc/train/Corn Gray leaf spot/2013Corn_GrayLeafSpot_0815_0003.JPG.jpg",
+  "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+  "conf": 0.8782176971435547
+ }
+]

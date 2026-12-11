@@ -1,0 +1,24 @@
+class,n_images,accuracy
+Tomato___healthy,23,0.0
+Tomato___Spider_mites Two-spotted_spider_mite,2,0.0
+Tomato___Bacterial_spot,24,0.0
+Cherry_(including_sour)___healthy,25,0.0
+Peach___healthy,24,0.0
+Tomato___Tomato_mosaic_virus,25,0.04
+Apple___Apple_scab,25,0.04
+Apple___Cedar_apple_rust,25,0.04
+Potato___Late_blight,23,0.043478260869565216
+Raspberry___healthy,22,0.045454545454545456
+Tomato___Leaf_Mold,21,0.047619047619047616
+Blueberry___healthy,26,0.11538461538461539
+Corn_(maize)___Common_rust_,25,0.12
+Potato___Early_blight,23,0.17391304347826086
+Corn_(maize)___Northern_Leaf_Blight,27,0.18518518518518517
+"Pepper,_bell___healthy",23,0.21739130434782608
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,21,0.23809523809523808
+"Pepper,_bell___Bacterial_spot",24,0.3333333333333333
+Apple___healthy,24,0.3333333333333333
+Tomato___Early_blight,24,0.3333333333333333
+Tomato___Septoria_leaf_spot,26,0.6538461538461539
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,19,0.6842105263157895
+Tomato___Late_blight,25,0.76

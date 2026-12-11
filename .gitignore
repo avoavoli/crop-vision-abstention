@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+.DS_Store
+04_Dataset/raw/
+04_Dataset/cache/

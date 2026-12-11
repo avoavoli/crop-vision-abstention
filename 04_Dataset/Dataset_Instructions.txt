@@ -1,0 +1,50 @@
+DATASET INSTRUCTIONS - Crop Vision with Abstention
+===================================================
+
+Three public datasets are used. NONE of them is stored in this ZIP (they are several GB);
+the script 03_Source_Code/download_data.py downloads a balanced SAMPLE of each one
+automatically (about 5,200 + 643 + 400 images, roughly 450 MB, 15-60 minutes depending on
+internet speed).
+
+1. PlantVillage  (lab photographs, training data)
+   Source   : https://huggingface.co/datasets/mohanty/PlantVillage   (mirror of
+              https://github.com/spMohanty/PlantVillage-Dataset)
+   Citation : D. P. Hughes and M. Salathe, "An open access repository of images on plant health
+              to enable the development of mobile disease diagnostics," arXiv:1511.08060, 2015.
+   Licence  : CC BY-SA 3.0
+   What is used : the "color" images of 38 classes; the file leaf-map.json from the same
+              repository tells which images show the SAME physical leaf (used to avoid leakage).
+
+2. PlantDoc  (field photographs, "unseen farms" test data)
+   Source   : https://github.com/pratikkayal/PlantDoc-Dataset
+   Citation : D. Singh et al., "PlantDoc: A dataset for visual plant disease detection,"
+              Proc. ACM India Joint Int. Conf. Data Science and Management of Data (CoDS-COMAD), 2020.
+   Licence  : CC BY 4.0
+   What is used : all 236 test images + 15 train images per class (643 images in total).
+              The model is NEVER trained on PlantDoc, so every image is "unseen".
+
+3. DTD - Describable Textures Dataset  (non-leaf images)
+   Source   : https://huggingface.co/datasets/cansa/Describable-Textures-Dataset-DTD
+              (original: https://www.robots.ox.ac.uk/~vgg/data/dtd/)
+   Citation : M. Cimpoi et al., "Describing textures in the wild," CVPR, 2014.
+   What is used : 400 random texture images (random seed 42).
+
+HOW TO PLACE THE DATA
+---------------------
+After running   python main.py download   the folder will look like this
+(you do not have to create anything by hand):
+
+04_Dataset/
+  raw/
+    leaf-map.json
+    plantvillage/<class name>/*.jpg        38 folders
+    plantdoc/{train,test}/<class name>/*.jpg
+    dtd/*.jpg
+  metadata/
+    plantdoc_files.txt                     fixed list of PlantDoc files (included in the ZIP)
+    index.csv                              created by  python main.py index
+    known_classes.json                     29 class names, created by the same command
+  Sample_Data/                             a few demo images (included in the ZIP)
+
+If the automatic download is blocked, download the datasets manually from the links above
+and copy them into the same folder structure (class sub-folders of .jpg files).
